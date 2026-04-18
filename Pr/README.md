@@ -1,39 +1,74 @@
-**Welcome to your Base44 project** 
+**Welcome to your CAREER AI project** 
 
-**About**
+#  AI-Based Career Guidance System
 
-View and Edit  your app on [Base44.com](http://Base44.com) 
+An AI-driven system that provides personalized career recommendations based on user skills, resume data, and industry job requirements. The system not only suggests suitable roles but also identifies skill gaps and generates a structured learning roadmap.
 
-This project contains everything you need to run your app locally.
+## Overview
 
-**Edit the code in your local development environment**
+Choosing the right career path can be overwhelming due to the vast amount of information available online. This project aims to simplify that process by using Artificial Intelligence and Natural Language Processing (NLP) to:
 
-Any change pushed to the repo will also be reflected in the Base44 Builder.
+- Match user profiles with relevant job roles
+- Identify missing skills required for those roles
+- Suggest a clear learning roadmap
 
-**Prerequisites:** 
+## Features
 
-1. Clone the repository using the project's Git URL 
-2. Navigate to the project directory
-3. Install dependencies: `npm install`
-4. Create an `.env.local` file and set the right environment variables
+-  Resume Upload & Skill Extraction  
+- Job Recommendation System (Top-K matching)  
+- Skill Gap Analysis  
+- Course Recommendation  
+- Career Roadmap Generation  
+- User-Friendly Web Interface  
 
-```
-VITE_BASE44_APP_ID=your_app_id
-VITE_BASE44_APP_BASE_URL=your_backend_url
+## Tech Stack
 
-e.g.
-VITE_BASE44_APP_ID=cbef744a8545c389ef439ea6
-VITE_BASE44_APP_BASE_URL=https://my-to-do-list-81bfaad7.base44.app
-```
+###  Backend
+- Python
+- Flask / Django
+- Scikit-learn (TF-IDF, Cosine Similarity)
+- Pandas, NumPy
 
-Run the app: `npm run dev`
+### Frontend
+- HTML, CSS, JavaScript
+- React (if used)
+- Tailwind CSS
 
-**Publish your changes**
+###  Tools
+- Git & GitHub
+- VS Code
+- Jupyter Notebook
 
-Open [Base44.com](http://Base44.com) and click on Publish.
+---
 
-**Docs & Support**
+##  How It Works
 
-Documentation: [https://docs.base44.com/Integrations/Using-GitHub](https://docs.base44.com/Integrations/Using-GitHub)
+1. User inputs skills or uploads resume  
+2. Resume is parsed and cleaned using NLP techniques  
+3. Skills are extracted and converted into feature vectors using TF-IDF  
+4. Cosine similarity is used to match user profile with job descriptions  
+5. System recommends top job roles  
+6. Skill gap analysis identifies missing skills  
+7. Courses are suggested and a roadmap is generated  
+##  Dataset
 
-Support: [https://app.base44.com/support](https://app.base44.com/support)
+- LinkedIn Job Postings Dataset (Kaggle)
+- Custom processed datasets for testing
+
+##  Evaluation
+
+Since the system is recommendation-based, evaluation is done using:
+
+- Scenario-based testing  
+- Relevance of recommended roles  
+- Accuracy of skill gap identification  
+- Practical usefulness of outputs  
+
+##  Installation
+
+```bash
+git clone https://github.com/your-username/AIbased_CareerGuidance.git
+cd AIbased_CareerGuidance
+pip install -r requirements.txt
+python app.py
+
