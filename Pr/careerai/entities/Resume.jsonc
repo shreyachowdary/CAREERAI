@@ -1,0 +1,81 @@
+{
+  "name": "Resume",
+  "type": "object",
+  "properties": {
+    "file_url": {
+      "type": "string",
+      "description": "URL of the uploaded resume file"
+    },
+    "file_name": {
+      "type": "string",
+      "description": "Original file name"
+    },
+    "extracted_text": {
+      "type": "string",
+      "description": "Extracted text content from resume"
+    },
+    "extracted_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Skills extracted from resume"
+    },
+    "extracted_tools": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Tools and technologies extracted"
+    },
+    "extracted_education": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Education details extracted"
+    },
+    "extracted_experience": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "company": {
+            "type": "string"
+          },
+          "duration": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Work experience extracted"
+    },
+    "extracted_projects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Projects extracted"
+    },
+    "parsed": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether resume has been parsed"
+    },
+    "parse_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the resume was last parsed"
+    }
+  },
+  "required": [
+    "file_url",
+    "file_name"
+  ]
+}

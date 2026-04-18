@@ -1,0 +1,76 @@
+{
+  "name": "Profile",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "description": "User's full name"
+    },
+    "email": {
+      "type": "string",
+      "description": "User's email"
+    },
+    "target_role": {
+      "type": "string",
+      "description": "Target career role or preferred career path"
+    },
+    "experience_level": {
+      "type": "string",
+      "enum": [
+        "entry",
+        "junior",
+        "mid",
+        "senior",
+        "lead",
+        "executive"
+      ],
+      "description": "Current experience level"
+    },
+    "industry": {
+      "type": "string",
+      "description": "Preferred industry"
+    },
+    "location": {
+      "type": "string",
+      "description": "Preferred job location"
+    },
+    "remote_preference": {
+      "type": "string",
+      "enum": [
+        "remote",
+        "hybrid",
+        "onsite",
+        "any"
+      ],
+      "description": "Remote work preference"
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of known skills"
+    },
+    "education": {
+      "type": "string",
+      "description": "Highest education level"
+    },
+    "bio": {
+      "type": "string",
+      "description": "Short professional bio"
+    },
+    "onboarding_complete": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether onboarding is complete"
+    },
+    "avatar_url": {
+      "type": "string",
+      "description": "Profile avatar URL"
+    }
+  },
+  "required": [
+    "full_name",
+    "email"
+  ]
+}

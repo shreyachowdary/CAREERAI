@@ -1,0 +1,84 @@
+{
+  "name": "JobMatch",
+  "type": "object",
+  "properties": {
+    "analysis_id": {
+      "type": "string",
+      "description": "Reference to the career analysis"
+    },
+    "title": {
+      "type": "string",
+      "description": "Job title"
+    },
+    "company": {
+      "type": "string",
+      "description": "Company name"
+    },
+    "location": {
+      "type": "string",
+      "description": "Job location"
+    },
+    "work_type": {
+      "type": "string",
+      "enum": [
+        "remote",
+        "hybrid",
+        "onsite"
+      ],
+      "description": "Work arrangement type"
+    },
+    "description": {
+      "type": "string",
+      "description": "Job description summary"
+    },
+    "required_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Skills required for this job"
+    },
+    "match_score": {
+      "type": "number",
+      "description": "Match score 0-100"
+    },
+    "matching_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Skills that match"
+    },
+    "missing_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Skills that are missing"
+    },
+    "apply_url": {
+      "type": "string",
+      "description": "Application URL"
+    },
+    "post_date": {
+      "type": "string",
+      "description": "When the job was posted"
+    },
+    "experience_level": {
+      "type": "string",
+      "description": "Required experience level"
+    },
+    "salary_range": {
+      "type": "string",
+      "description": "Salary range if available"
+    },
+    "source": {
+      "type": "string",
+      "description": "Job data source"
+    }
+  },
+  "required": [
+    "title",
+    "company"
+  ]
+}

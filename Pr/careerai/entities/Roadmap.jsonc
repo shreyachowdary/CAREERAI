@@ -1,0 +1,104 @@
+{
+  "name": "Roadmap",
+  "type": "object",
+  "properties": {
+    "analysis_id": {
+      "type": "string",
+      "description": "Reference to career analysis"
+    },
+    "title": {
+      "type": "string",
+      "description": "Roadmap title"
+    },
+    "target_role": {
+      "type": "string",
+      "description": "Target role for this roadmap"
+    },
+    "skill_focus": {
+      "type": "string",
+      "description": "Primary skill or area this roadmap covers"
+    },
+    "estimated_duration": {
+      "type": "string",
+      "description": "Total estimated duration"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "description": "Overall difficulty level"
+    },
+    "stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "stage_number": {
+            "type": "number"
+          },
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "duration": {
+            "type": "string"
+          },
+          "prerequisites": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "tools": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "mini_projects": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "learning_outcomes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "resources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "description": "Learning stages"
+    },
+    "expected_outcome": {
+      "type": "string",
+      "description": "What the user will achieve"
+    },
+    "selected": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether user selected this roadmap"
+    },
+    "progress": {
+      "type": "number",
+      "default": 0,
+      "description": "Completion progress 0-100"
+    }
+  },
+  "required": [
+    "title",
+    "target_role"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "CareerAnalysis",
+  "type": "object",
+  "properties": {
+    "resume_id": {
+      "type": "string",
+      "description": "Reference to the resume used"
+    },
+    "target_role": {
+      "type": "string",
+      "description": "Target role analyzed"
+    },
+    "overall_score": {
+      "type": "number",
+      "description": "Overall match score 0-100"
+    },
+    "matched_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Skills that match the target role"
+    },
+    "missing_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Skills missing for the target role"
+    },
+    "role_matches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "type": "string"
+          },
+          "score": {
+            "type": "number"
+          },
+          "explanation": {
+            "type": "string"
+          },
+          "key_matching_skills": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "description": "Best-fit role matches with scores"
+    },
+    "strengths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Key strengths identified"
+    },
+    "improvement_areas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Areas for improvement"
+    },
+    "summary": {
+      "type": "string",
+      "description": "Analysis summary"
+    },
+    "analysis_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When analysis was performed"
+    }
+  },
+  "required": [
+    "resume_id",
+    "target_role"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "name": "ATSAnalysis",
+  "type": "object",
+  "properties": {
+    "resume_id": {
+      "type": "string",
+      "description": "Reference to the resume"
+    },
+    "analysis_id": {
+      "type": "string",
+      "description": "Reference to the career analysis"
+    },
+    "target_role": {
+      "type": "string",
+      "description": "Target role for ATS analysis"
+    },
+    "ats_score": {
+      "type": "number",
+      "description": "ATS compatibility score 0-100"
+    },
+    "matched_keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "ATS keywords found in resume"
+    },
+    "missing_keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "ATS keywords missing from resume"
+    },
+    "suggestions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "keyword": {
+            "type": "string"
+          },
+          "importance": {
+            "type": "string",
+            "enum": [
+              "critical",
+              "important",
+              "nice_to_have"
+            ]
+          },
+          "suggestion": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Suggestions to improve ATS score"
+    },
+    "formatting_tips": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Resume formatting suggestions"
+    },
+    "analysis_date": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "resume_id",
+    "target_role"
+  ]
+}

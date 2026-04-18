@@ -1,0 +1,62 @@
+{
+  "name": "CourseRecommendation",
+  "type": "object",
+  "properties": {
+    "analysis_id": {
+      "type": "string",
+      "description": "Reference to career analysis"
+    },
+    "skill": {
+      "type": "string",
+      "description": "Skill this course addresses"
+    },
+    "title": {
+      "type": "string",
+      "description": "Course title"
+    },
+    "provider": {
+      "type": "string",
+      "description": "Course provider (Coursera, Udemy, etc.)"
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "description": "Course difficulty level"
+    },
+    "duration": {
+      "type": "string",
+      "description": "Estimated duration"
+    },
+    "reason": {
+      "type": "string",
+      "description": "Why this course is recommended"
+    },
+    "url": {
+      "type": "string",
+      "description": "Course URL"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "description": "Priority for career goals"
+    },
+    "saved": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether user saved this course"
+    }
+  },
+  "required": [
+    "skill",
+    "title",
+    "provider"
+  ]
+}
